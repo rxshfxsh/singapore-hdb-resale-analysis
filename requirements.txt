@@ -1,0 +1,7 @@
+dependent libraries used for this project: I have made use of the pandas, numpy, matplotlib and the seaborn libraries for this project.
+
+I have used the pandas library to do data cleaning, manipulation and wrangling. I also used it to handle the csv files and inspect the datasets. So I used it for data loading (loading of the csv files), data inspection (used it to preview the first few rows of the datasets), data cleaning (to clean the datasets whereby I removed the unnecessary rows and columns and renamed the columns when necessary), data transformation (extracted parts of the string, grouped data and calculated statistics, created pivot tables for visualisation).
+
+I have used the numpy library for numerical preprocessing and transformation. I have used it to categorise my data and converted the extracted string values into integers using the .astype(int) for the numerical operations.
+
+I have used the matplotlib library to customise and display the basic plots. I have used it mainly to plot my data visualisations as the seaborn library is built on top of this library. Hence, I have used the matplotlib and the seaborn libraries in various places to construct my visualisations based on my datasets that I have created.
